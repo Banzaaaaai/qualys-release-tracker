@@ -28343,7 +28343,23 @@
       "GAV"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "August 05, 2024 (Updated on August 30, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "The following are the new features available with the CSAM subscription."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-28T21:56:33.834973+00:00",
+      "status": "success"
+    }
   },
   "e3d69ccaaa99": {
     "key": "e3d69ccaaa99",
@@ -28365,7 +28381,23 @@
       "PM"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "August 05, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we introduced a new tab, theReportstab, which provides a unified view of reports generated from the Patch Management UI."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-28T21:56:33.834973+00:00",
+      "status": "success"
+    }
   },
   "fd54c2beda6a": {
     "key": "fd54c2beda6a",
@@ -28386,7 +28418,27 @@
       "UD"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "August 01, 2024",
+      "features": [],
+      "issues_fixed": [
+        {
+          "component": "UD-VM",
+          "issue": "We have fixed an issue where the asset count displayed zero in the scheduled report while the dashboard widget displayed the correct asset count."
+        },
+        {
+          "component": "UD",
+          "issue": "We have fixed an issue in which the widgets displayed colors different than the colors configured in the widget rules under Display Settings for all modules."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-28T21:56:33.834973+00:00",
+      "status": "success"
+    }
   },
   "a2a6da9a0dbc": {
     "key": "a2a6da9a0dbc",
@@ -28396,7 +28448,23 @@
       "VMDR"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 31, 2024(Updated on August 13, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Vulnerability Management Detection and Response (VMDR) has now added Threat Intelligence to its existing list of features. By introducing Threat Intelligence, we ensure that the occurrence of cyber threats is listed, and you can prioritize the…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-28T21:56:33.834973+00:00",
+      "status": "success"
+    }
   },
   "d21c9262093f": {
     "key": "d21c9262093f",
@@ -28406,7 +28474,64 @@
       "WAS"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 23, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can create widgets to display data for applications, which includes data for web applications and APIs."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Web Application creation",
+          "issue": "We have resolved an issue where the user could not create a web application without www. Now, the user can create and edit a web application without www."
+        },
+        {
+          "component": "Purge burp findings",
+          "issue": "We have fixed an issue where the burp findings did not get purged although thePurge Burp issues for the web application before importcheck box was selected while importing burp findings."
+        },
+        {
+          "component": "Search Tokens",
+          "issue": "An issue was observed where the scan.startDate token search did not display correct data in theScan Listtab."
+        },
+        {
+          "component": "Progressive Scanning",
+          "issue": "An issue was observed when the user launched the scan using the Scan Again option; the progressive scanning option is disabled if the previous scan was not complete. The issue is resolved.This is applicable only if the previous scan did not complete with the status Time limit Reached or Service Error detected."
+        },
+        {
+          "component": "Time zone settings",
+          "issue": "We have fixed an issue where the scheduled scan displays the time in GMT even if the date display is set toUse browser time zoneoption in the user profile settings."
+        },
+        {
+          "component": "Scanner Appliance",
+          "issue": "An issue was observed where the VLAN information was not displayed in the Scanner Appliance Information dialog box. The issue is resolved andVLAN information is now displayed for scanner appliances."
+        },
+        {
+          "component": "Saved searches, Dashboard",
+          "issue": "We have fixed an issue where the user could retrieve saved searches while adding widgets to the dashboard for Web Application Scanning."
+        },
+        {
+          "component": "Global Settings Exclusions",
+          "issue": "We have fixed an issue where the Web Application Scanning stopped responding when the user tried to add parameters in theExclusionssection inGlobal Settingstab."
+        },
+        {
+          "component": "WAS scans",
+          "issue": "Multiple issues were observed in the WAS vulnerability scan processing. The scan issues are resolved."
+        },
+        {
+          "component": "Edit scan schedule",
+          "issue": "We have fixed an issue where after the user edited the scan schedule, the updated values of the option profiles and can scan settings reverted to"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-28T21:56:33.834973+00:00",
+      "status": "success"
+    }
   },
   "9ca9ca3c8dc2": {
     "key": "9ca9ca3c8dc2",
