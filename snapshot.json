@@ -28859,7 +28859,23 @@
       "VMDR"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 27, 2024(Updated on: July 23, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Exploit Type and RTI are also listed in the TrueRisk Score and its Contributing Factors. For more information about the TrueRisk Score and its Contributing Factors, refer toVMDR Online Help."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T21:57:46.516352+00:00",
+      "status": "success"
+    }
   },
   "8d7d58bfcca5": {
     "key": "8d7d58bfcca5",
@@ -28869,7 +28885,28 @@
       "QS"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 05, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "During an image scan, a QScanner Storage driver avoids the 'image save' operation, which can sometimes be time-consuming. QScanner has introduced a new storage driver for scans using the 'Containerd' runtime. Until now, QScanner offered the…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Reports",
+          "issue": "QScanner reported a false Positive entry for 'zlib vulnerability' and provided an error -Ubuntu Security Notification for zlib Vulnerability (USN-5570-2)."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T21:57:46.516352+00:00",
+      "status": "success"
+    }
   },
   "c8ea798ceb89": {
     "key": "c8ea798ceb89",
@@ -28879,7 +28916,23 @@
       "UD"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 25, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "As Qualys Global AssetView (GAV) application will soon become obsolete, we recommend you migrate its dashboards to the Qualys Unified Dashboard (UD) application."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T21:57:46.516352+00:00",
+      "status": "success"
+    }
   },
   "79a06e11e4dc": {
     "key": "79a06e11e4dc",
@@ -28890,7 +28943,23 @@
       "GAV"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 21, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "The following are the new features available with the CSAM subscription."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T21:57:46.516352+00:00",
+      "status": "success"
+    }
   },
   "4ebdfb776c65": {
     "key": "4ebdfb776c65",
@@ -28912,7 +28981,36 @@
       "CS"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 19, 2024 (updated on July 16, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "CS Sensor saves the image and creates a .tar output. This operation can be time-consuming if the image size is large. If you have a 'containerd' runtime installed, and your image is pulled locally, you can avoid image saving with the help…"
+        },
+        {
+          "heading": "Helm Chart 1.12.0 Updates",
+          "summary": "The Qualys Container Security package consists of the 'values.yaml' file which deploys the sensor in various environments. This section explains the updates in the latest Helm chart (values.yaml) file."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Scan in Docker Swarm",
+          "issue": "Sensor deployed in a Docker Swarm environment got terminated with 'Error: Cannot read sensor id from CGroups!'"
+        },
+        {
+          "component": "Scan in Amazon Linux AMI 2023 ECS Cluster",
+          "issue": "CS Sensor deployed in an Amazon Linux AMI 2023 ECS Cluster got terminated withirrecoverableError 10 and started the container with incorrect arguments."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T21:57:46.516352+00:00",
+      "status": "success"
+    }
   },
   "371cba5c9e0f": {
     "key": "371cba5c9e0f",
