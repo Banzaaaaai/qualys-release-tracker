@@ -28543,7 +28543,112 @@
       "VM"
     ],
     "month_label": "August 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "August 01, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "To improve/enhance user interactions with the Qualys Cloud Platform, the following changes are implemented in this release"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "VM - Scans",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Report Schedule",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - UI General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List Detection API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - API General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - VMDR OT",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Asset Groups",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List Detection API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List Detection API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Schedule",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Schedule",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Authentication Records",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC-Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC",
+          "issue": "Policy Compliance"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T16:30:29.852501+00:00",
+      "status": "success"
+    }
   },
   "d20f042e68bc": {
     "key": "d20f042e68bc",
@@ -28566,7 +28671,27 @@
       "CRI"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 29, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Google has announced a policy update regarding digital security certificates. Due to repeated compliance failures, certificates issued by the Certificate Authority (CA) Entrust will no longer be trusted. This policy is implemented to maintain the…"
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": "We resolved an issue where the user could not see internal sites in theInternal Sitestab by making relevant code changes."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T16:30:29.852501+00:00",
+      "status": "success"
+    }
   },
   "ac9e4cb95f9b": {
     "key": "ac9e4cb95f9b",
@@ -28588,7 +28713,23 @@
       "CAR"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 22, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "You can view the script details from theJobspage. This provides you better visibility and showcases all the script-related details."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T16:30:29.852501+00:00",
+      "status": "success"
+    }
   },
   "11e2011bb38c": {
     "key": "11e2011bb38c",
@@ -28614,7 +28755,68 @@
       "WAS"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 12, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, Qualys Cloud Agent allows you to reset the custom logo and custom title. Earlier, you could only update them once and had no option to reset them."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent-API",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Portal",
+          "issue": "CSAM"
+        },
+        {
+          "component": "Portal",
+          "issue": "VM"
+        },
+        {
+          "component": "Portal",
+          "issue": "CSAM"
+        },
+        {
+          "component": "Portal",
+          "issue": "CSAM"
+        },
+        {
+          "component": "Portal",
+          "issue": "CSAM"
+        },
+        {
+          "component": "SAQ UI",
+          "issue": "SAQ"
+        },
+        {
+          "component": "WAS API",
+          "issue": "Web Application Scanning"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T16:30:29.852501+00:00",
+      "status": "success"
+    }
   },
   "911a0454a30d": {
     "key": "911a0454a30d",
@@ -28636,7 +28838,18 @@
       "VMDR Mobile"
     ],
     "month_label": "July 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "July 2, 2024",
+      "features": [],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T16:30:29.852501+00:00",
+      "status": "success"
+    }
   },
   "4dfa890ed575": {
     "key": "4dfa890ed575",
