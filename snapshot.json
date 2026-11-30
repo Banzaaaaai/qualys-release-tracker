@@ -29021,7 +29021,64 @@
       "VM"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 24, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "Previously, when you viewed individual IP or IP ranges in an Asset Group, all were displayed on a single line. This created confusion about where an IP or IP range ended and where a new one started."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "VM - User Management",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Vulnerability Scan UI/API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List Detection API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Remediation",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM-QWEB",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC - New UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - QWEB",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - New UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PCUI",
+          "issue": "Policy Compliance"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
+      "status": "success"
+    }
   },
   "1fb86163b7d4": {
     "key": "1fb86163b7d4",
@@ -29043,7 +29100,23 @@
       "FIM"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 5, 2024",
+      "features": [
+        {
+          "heading": "What's New",
+          "summary": "With this release, FIM now supports Symlink or symbolic links within the specified directories on Linux assets."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
+      "status": "success"
+    }
   },
   "1491b6cb4804": {
     "key": "1491b6cb4804",
@@ -29053,7 +29126,23 @@
       "CS"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 12, 2024 (Updated on September 24, 2024)",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "With this release, Qualys has introduced a new sensor type—Cluster Sensor 1.1.0—which collects Kubernetes (K8s) inventory data of resources such as PODs and Namespaces present in your clusters. Cluster sensor fetches the details of a POD, such as…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
+      "status": "success"
+    }
   },
   "45f20b56a703": {
     "key": "45f20b56a703",
@@ -42813,6 +42902,58 @@
     "enrichment": {
       "attempts": 1,
       "last_attempt_at": "2026-11-25T18:10:51.238413+00:00",
+      "status": "success"
+    }
+  },
+  "4d032e898d53": {
+    "key": "4d032e898d53",
+    "url": "https://docs.qualys.com/en/ps/release-notes/ps/release_2_8.htm",
+    "title": "Network Passive Sensor 2.8",
+    "tags": [
+      "PNS"
+    ],
+    "month_label": "November 2026",
+    "detected_at": "2026-11-30T20:30:17+00:00",
+    "details": {
+      "release_date": "November 30, 2026This release introduces activity logs that provide visibility into sensor operations and configuration changes.",
+      "features": [
+        {
+          "heading": "Track Sensor and Configuration Changes in Activity Logs",
+          "summary": "What's New for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
+      "status": "success"
+    }
+  },
+  "6c01af06ea3e": {
+    "key": "6c01af06ea3e",
+    "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_14.htm",
+    "title": "Out-of-Band Configuration Assessment 1.14",
+    "tags": [
+      "OCA"
+    ],
+    "month_label": "November 2026",
+    "detected_at": "2026-11-30T20:30:17+00:00",
+    "details": {
+      "release_date": "November 18, 2026This release introduces visual and design enhancements to the Out-of-band Configuration Assessment (OCA) user interface.",
+      "features": [
+        {
+          "heading": "Enhanced User Interface",
+          "summary": "What Changed For You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
       "status": "success"
     }
   }
