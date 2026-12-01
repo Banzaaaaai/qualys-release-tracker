@@ -29163,7 +29163,23 @@
       "EDR"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 7, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "We have added detection types in the drop-down list for theevent.detectiontypetoken. You get the list of objects that are impacted based on the selection of the following detection types"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T05:17:35.438640+00:00",
+      "status": "success"
+    }
   },
   "618cca9ced01": {
     "key": "618cca9ced01",
@@ -29173,7 +29189,47 @@
       "TC"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 13, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "TotalCloud 2.10 brings updates to Insights, CDR, mandates, and controls."
+        },
+        {
+          "heading": "Common Features",
+          "summary": "Common features introduced to the TotalCloud application in this release."
+        },
+        {
+          "heading": "Amazon Web Services",
+          "summary": "With this release, we have added new AWS Inventory resources to enable CIEM. These resources can help manage access and identities across your AWS environment. With CIEM, you can ensure that permissions granted to the identities in your cloud follow…"
+        },
+        {
+          "heading": "New Insights",
+          "summary": "With this release, we have introduced support for new insight findings. These findings can greatly improve your threat prioritization."
+        },
+        {
+          "heading": "New Tokens",
+          "summary": "With this release, we have introduced support for new tokens."
+        },
+        {
+          "heading": "Updated Mandates",
+          "summary": "With this release, we bring updates to a mandate."
+        },
+        {
+          "heading": "Control Changes",
+          "summary": "Changes introduced to controls in this release."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T05:17:35.438640+00:00",
+      "status": "success"
+    }
   },
   "7a2dcefb1760": {
     "key": "7a2dcefb1760",
@@ -29184,7 +29240,27 @@
       "CRI"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 04, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we have added support for assets and certificates for web applications scanned by WAS. Users with an active WAS subscription now have the ability to view all assets scanned by WAS directly within Certificate View."
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": "The user received a certificate with a blank name, as the Common Name field was empty. To address this issue, relevant changes have been made to the code. Now, if the Common Name is empty, the certificate will take its name from the Subject…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T05:17:35.438640+00:00",
+      "status": "success"
+    }
   },
   "813ed74e7d48": {
     "key": "813ed74e7d48",
@@ -29204,7 +29280,64 @@
       "XDR"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "June 03, 2024",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "With this feature, the Cloud Agent can be configured to fetch the authentication credentials for the database instances through the CyberArk vault for database assessment. This is applicable only for policy compliance control assessment."
+        },
+        {
+          "heading": "Enhancements for Patch Management",
+          "summary": "With the system reboot feature, you can create a job with theSystem Rebootpre-action, which will automatically reboot the assets in thePending Manual Rebootstatus."
+        },
+        {
+          "heading": "Enhancements for Endpoint Detection and Response",
+          "summary": "With this enhancement, you can add IP addresses to be excluded while quarantining an asset. Earlier, this feature allowed only process-based exclusion."
+        },
+        {
+          "heading": "Behavior Changes",
+          "summary": "There are no behavior changes in this release."
+        },
+        {
+          "heading": "Platform Coverage Support",
+          "summary": "There is no new platform coverage added in this release."
+        },
+        {
+          "heading": "Known Issues, Limitations, and Workarounds",
+          "summary": "There are no known issues and limitations available for this release."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "CRM-122462",
+          "issue": "Fixed an issue where the Cloud Agent server was rebooting when the self-protection feature was enabled for Cloud Agent."
+        },
+        {
+          "component": "CRM-119829",
+          "issue": "Fixed an issue with circular logging for Qualys Cloud Agent minidump files. Now, Cloud Agent retains only 10 minidump files."
+        },
+        {
+          "component": "CRM-105046",
+          "issue": "Fixed an issue where proxy keys were getting deleted after upgrading Cloud Agent for the Azure-based Windows server."
+        },
+        {
+          "component": "CRM-116127",
+          "issue": "Fixed an issue where Qualys Cloud Agent was collecting incorrect data for Policy Compliance CID 2398."
+        },
+        {
+          "component": "CRM-121313",
+          "issue": "Fixed an issue where the Cloud Agent service was stopping during the upgrade due to an unstable database file."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T05:17:35.438640+00:00",
+      "status": "success"
+    }
   },
   "97b29b4a75de": {
     "key": "97b29b4a75de",
@@ -29214,7 +29347,27 @@
       "Conn"
     ],
     "month_label": "June 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 13, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "Connector 2.3 brings updates to AWS connectors and bug fixes."
+        },
+        {
+          "heading": "Amazon Web Services",
+          "summary": "With this release, the scanner machine for Snapshot-based scan no longer uses SSM to communicate, we have added support for a new HTTP server instead. As a result, the previously recommended SSM rate limit of 25 is no longer required for customers…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T05:17:35.438640+00:00",
+      "status": "success"
+    }
   },
   "f5667110c874": {
     "key": "f5667110c874",
