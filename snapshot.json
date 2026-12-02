@@ -29377,7 +29377,72 @@
       "WAS"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 23, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, the following changes are made to the Web Application Scanning user interface"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Web Application",
+          "issue": "An issue was observed where the user could not add a domain name containing a double dash (-) while creating or editing a web application. The issue is resolved."
+        },
+        {
+          "component": "Report Template",
+          "issue": "Multiple issues were observed when the template assigned to the scheduled report was deleted, the template name was still visible in the Reports and View Schedules Report window.Now, when the template assigned to a scheduled report is deleted, the template name is not available in the Reports and View Scheduled Report window and the user can select a new template while editing a report schedule."
+        },
+        {
+          "component": "Authentication Record",
+          "issue": "We have fixed an issue where the authentication record is displayed as None in the WAS scheduled scan, although the authentication record is selected while creating a scan schedule."
+        },
+        {
+          "component": "Scan Schedule, Tags",
+          "issue": "In a scenario where the user tries to edit a scan schedule in theScan Target, if theInclude web applications with the selected tagsare set toALL, the value changes to Any after the scan schedule is saved.This issue is resolved now."
+        },
+        {
+          "component": "Scans",
+          "issue": "An issue where the scan got canceled immediately after the scan started, although the cancelation date was set in the scan settings."
+        },
+        {
+          "component": "Proxy settings, External Scanners",
+          "issue": "We have fixed an issue where the Web Application Scanning stopped responding when the user tried to change the proxy settings while editing multiple web applications.Now, if the user selects to edit multiple web applications, the user cannot edit the proxy settings if theEnable Proxy Support For External Scanning flag is set to No."
+        },
+        {
+          "component": "Web Application",
+          "issue": "We have fixed an issue where the user could not add or delete www from theWeb Application URL while editing a web application."
+        },
+        {
+          "component": "Dashboard, TruRisk Widget",
+          "issue": "An issue was observed where the user added a detection query in the TruRisk widget. In this case, upon clicking the vulnerability count, theDetectiontab did not display any data.This issue is resolved, and the TruRisk widget can be used by adding an additional query for detection."
+        },
+        {
+          "component": "Report Template, Tags",
+          "issue": "We have fixed an issue where the user could not delete an assigned tag while editing a report template."
+        },
+        {
+          "component": "Report Template",
+          "issue": "Earlier, a web application or scorecard report was created using a custom template, the user could not expand the Results section to view details of the QIDs.The issue is resolved, and the user can expand the Result section and view details of the detections."
+        },
+        {
+          "component": "Web Application Report, Dynamic Search List",
+          "issue": "In a scenario where the user creates and includes a dynamic search list in the web application report template, the Online Reports tab displays detections that are not included in the dynamic search list.This issue is fixed."
+        },
+        {
+          "component": "Authentication Record",
+          "issue": "We have fixed an issue where the authentication record is not used while performing scans when the user launches scan for multiple web applications with Form or OAuth2 authentication with Selenium script."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T04:59:11.804695+00:00",
+      "status": "success"
+    }
   },
   "bae3e081b515": {
     "key": "bae3e081b515",
@@ -29391,7 +29456,88 @@
       "WAS"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 29, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this new feature, you can configure Cloud Agent to fetch the database authentication credentials using CyberArk Vault and perform database assessment from the Cloud Agent user interface."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "Cloud Agent UI",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "VM-API General",
+          "issue": "VMDR"
+        },
+        {
+          "component": "CA-API",
+          "issue": "Asset Management"
+        },
+        {
+          "component": "Shared Portal - Data Discrepancy",
+          "issue": "WAS"
+        },
+        {
+          "component": "Asset Tagging Service (ATS), Shared - Portal",
+          "issue": "CSAM/GAV"
+        },
+        {
+          "component": "HDS, Shared-Portal",
+          "issue": "CSAM/GAV"
+        },
+        {
+          "component": "AV - Connector API",
+          "issue": "Connector"
+        },
+        {
+          "component": "Portal",
+          "issue": "Portal-VM"
+        },
+        {
+          "component": "SAQ UI",
+          "issue": "SAQ"
+        },
+        {
+          "component": "WAS UI",
+          "issue": "WAS"
+        },
+        {
+          "component": "WAS-API",
+          "issue": "WAS"
+        },
+        {
+          "component": "WAS-API",
+          "issue": "WAS"
+        },
+        {
+          "component": "WAS-API",
+          "issue": "WAS"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T04:59:11.804695+00:00",
+      "status": "success"
+    }
   },
   "d7ad8e3b03e6": {
     "key": "d7ad8e3b03e6",
@@ -29417,7 +29563,44 @@
       "VM"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 22, 2024",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "There are no new features in this release."
+        },
+        {
+          "heading": "Cloud Agent Enhancements",
+          "summary": "Updated the base image used for the Cloud Agent Redhat Enterprise Linux CoreOS to OEL 8.9 Slim."
+        },
+        {
+          "heading": "Behavior Changes",
+          "summary": "There are no behavior changes in this release."
+        },
+        {
+          "heading": "Platform Coverage Support",
+          "summary": "There is no new platform coverage added in this release."
+        },
+        {
+          "heading": "Known Issues",
+          "summary": "There are no known limitations in this release."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "CRM-115602",
+          "issue": "Fixed an issue where the Cloud Agent could not be provisioned because of multiple MAC addresses."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T04:59:11.804695+00:00",
+      "status": "success"
+    }
   },
   "e046f8eb329e": {
     "key": "e046f8eb329e",
@@ -29427,7 +29610,23 @@
       "PM"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 27, 2024 (Updated on June 27, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "You can view the installation date and time of patches installed on Windows, Linux, and Mac assets. The patch installation date and time are shown according to your browser (user profile) timezone and the UTC timezone."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T04:59:11.804695+00:00",
+      "status": "success"
+    }
   },
   "4d0467685648": {
     "key": "4d0467685648",
@@ -29448,7 +29647,27 @@
       "UD"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 27, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "When creatingCustom Labelsin Bar and Pie Widget, we have reduced the character limit from 300 to 25. With the reduced character limit, the labels on the bar charts will be easily readable in the dashboard report. The following screenshot is an…"
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T04:59:11.804695+00:00",
+      "status": "success"
+    }
   },
   "718c9d72b48d": {
     "key": "718c9d72b48d",
