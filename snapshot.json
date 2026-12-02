@@ -29678,7 +29678,23 @@
       "GAV"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 24, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "The following are the new features available with the CSAM subscription."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
+      "status": "success"
+    }
   },
   "eb43ae615ab7": {
     "key": "eb43ae615ab7",
@@ -29700,7 +29716,23 @@
       "SA"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 06, 2024 (Updated May 23, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "This release brings new features and updates to supported cloud platforms, data centers, and desktop platforms."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
+      "status": "success"
+    }
   },
   "b921a070ed71": {
     "key": "b921a070ed71",
@@ -43326,6 +43358,177 @@
     "enrichment": {
       "attempts": 1,
       "last_attempt_at": "2026-11-30T20:30:17.377928+00:00",
+      "status": "success"
+    }
+  },
+  "de7653be93a0": {
+    "key": "de7653be93a0",
+    "url": "https://docs.qualys.com/en/cs-sensor/release-notes/cs_sensor/release_1_46.htm",
+    "title": "Container Security Sensor 1.46",
+    "tags": [
+      "CS"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-02T12:45:49+00:00",
+    "details": {
+      "release_date": "DECEMBER 1, 2026- Qualys strongly recommends upgrading your Qualys Container Security Sensor to 1.46.0 to avail the latest features, enhancements, and fixes.- Ensure that you also update your existing Sensor Deployment YAML files with the latest YAML files published with the 1.46.0 release.",
+      "features": [
+        {
+          "heading": "Expanded Sensor Configuration Through the Sensor Profile",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Proxy Support for Registry and Cloud Connections in installsensor.sh",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Custom Labels and Annotations Support in Helm Chart",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Fixes",
+          "summary": "The following reported and notable customer issues are fixed in this release."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
+      "status": "success"
+    }
+  },
+  "844710ca0805": {
+    "key": "844710ca0805",
+    "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46_api.htm",
+    "title": "Container Security 1.46 API",
+    "tags": [
+      "API",
+      "CS"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-02T12:45:49+00:00",
+    "details": {
+      "release_date": "November 30, 2026",
+      "features": [
+        {
+          "heading": "Filter SCA Vulnerabilities in the Code and Vulnerability Lists",
+          "summary": "You can now choose whether the code and vulnerability lists include Software Composition Analysis (SCA) vulnerabilities. Use the newincludeScaVulnquery parameter to include or exclude SCA vulnerabilities in the API response. By default, the response…"
+        },
+        {
+          "heading": "Tagging Support for Code Assets",
+          "summary": "You can also cascade a tag assigned to a code asset to the images associated with the asset. The tagging APIs now acceptCODEas an entity type. The following APIs are updated to support this feature."
+        },
+        {
+          "heading": "Policy Support for Code Assets",
+          "summary": "You can now create centralized CI/CD policies for code assets and evaluate code scans against them. Similar to image assessment policies, code policies contain rules that determine whether a code scan passes or fails."
+        },
+        {
+          "heading": "Create and Manage Container Runtime Security Rules and Policies",
+          "summary": "With the new CRS APIs, you can create and manage custom Container Runtime Security (CRS) rules and policies. A rule defines the file or network activity that CRS monitors. A policy applies one or more rules to workloads based on Kubernetes clusters,…"
+        },
+        {
+          "heading": "New Image and Container Compliance Report Templates",
+          "summary": "You can now generate compliance reports that list the result of each compliance control (CID) for every image or container. Earlier, a compliance report for multiple images or containers showed only the overall compliance status (pass or fail), and…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": [
+        "CVE-2019-11358",
+        "CVE-2024-12345",
+        "CVE-2024-22195",
+        "CVE-2024-34064",
+        "CVE-2024-56201",
+        "CVE-2024-56326",
+        "CVE-2025-27516"
+      ]
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
+      "status": "success"
+    }
+  },
+  "e4a473581eb7": {
+    "key": "e4a473581eb7",
+    "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46.htm",
+    "title": "Container Security 1.46",
+    "tags": [
+      "CS"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-02T12:45:49+00:00",
+    "details": {
+      "release_date": "November 30, 2026Container Security 1.46 introduces Image and Container Compliance Reports, CRS Rule and Policy Management via UI and API, policy and events for code assets, remote sensor log collection and flag configuration, SCA vulnerability filtering, tagging and retention for code assets, Attack Path Insights, Count and TruRisk™ Trending widgets, Dashboard and Trending views on the Vulnerabilities page, expanded dynamic exception QQL filters, and several report and sensor improvements. KSPM enhancements include CIS OKE Benchmark v2.0 controls and Kubernetes Posture Report improvements.",
+      "features": [
+        {
+          "heading": "Introduced Container Runtime Policy: UI and API Support",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Introduced Count and TruRisk™ Trending Widgets for Assets",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Enhanced Vulnerabilities Page: Dashboard, Trending Views, Attack Path Insights, and New Filters",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Enhanced Hosts Page: All Container Runtimes Now Displayed",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Enhanced Dynamic Exceptions: New Fields and Expanded Container QQL Filters",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Introduced Image and Container Compliance Reports: CID-Level Pass/Fail Breakdown",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Enhanced Vulnerability Reports: Deleted Registries, Exception Names, and Image Identifiers",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Enhanced Image Secret Report: OS Column Now Available",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Introduced Policy, Policy Evaluation, and Events for Code Assets",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Enhanced SCA Vulnerability Filtering on Code and Vulnerabilities Pages",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Introduced Tagging and Retention Support for Code Assets",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "KSPM Enhancements: CIS OKE Benchmark v2.0 and Posture Report Improvements",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Enhanced Sensor Management: Remote Log Collection, Remote Flag Support, and Sensor Data Retention",
+          "summary": "What'S NEW For You"
+        },
+        {
+          "heading": "Enhanced Registry Scan: Edit Scan Jobs and Parallel Scanning",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Enhanced Sensor Profile Quick Filter: Filter by Assigned Profile Name",
+          "summary": "What Changed For You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
       "status": "success"
     }
   }
