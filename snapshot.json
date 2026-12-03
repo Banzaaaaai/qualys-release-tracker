@@ -29979,7 +29979,13 @@
       "QGS"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "status": "failed",
+      "error": "All 3 fetch attempts failed for https://docs.qualys.com/en/qgs/release-notes/qgs/release_3.7.htm"
+    }
   },
   "4de732da4d4e": {
     "key": "4de732da4d4e",
@@ -29989,7 +29995,27 @@
       "CS"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 29. 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Qualys strongly recommends using the latestQualys Cloud Formation Templateand the updated Qualys Lambda function while scanning the container images in ECS Fargate."
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": "The following issue has been fixed with this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "status": "success"
+    }
   },
   "0ae88469fbfc": {
     "key": "0ae88469fbfc",
@@ -29999,7 +30025,23 @@
       "UD"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 26, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "TheMy Scoped Vulnerabilitiesfilter is available only for the Vulnerability Management application. The filter provides the list of assets tagged for a specific vulnerability from theRoles and Scopessection of the QualysAdministrationapplication. You…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "status": "success"
+    }
   },
   "7fc39e4bc34b": {
     "key": "7fc39e4bc34b",
@@ -30009,7 +30051,23 @@
       "VMDR Mobile"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 26, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "When you create or modify the connector from theConfigurationtab, you can see the following changes to the polling frequency value selection"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "status": "success"
+    }
   },
   "de960fc24bbe": {
     "key": "de960fc24bbe",
@@ -30019,7 +30077,23 @@
       "VMDR OT"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 22, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, Customized Solution Comments for ICS QID from VM/VMDR can now be viewed in theGeneral Informationsection ofVulnerability Details. This allows you to write customized solutions specific to your environment. Your comment is then…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "status": "success"
+    }
   },
   "b016ac3afb11": {
     "key": "b016ac3afb11",
