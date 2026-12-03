@@ -29742,7 +29742,23 @@
       "EDR"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 20, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "We have added support for the Linux Operating Systems for theConnect to Hostoption in theQuick Actionsmenu of theAssetstab. Using the following Linux commands, you can access endpoints directly from the Qualys console. The Connect to Host option is…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T09:25:52.546636+00:00",
+      "status": "success"
+    }
   },
   "d3679232055a": {
     "key": "d3679232055a",
@@ -29753,7 +29769,84 @@
       "VM"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 14, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "With this enhancement, you can now scan all public facing virtual machines in GCP cloud using Cloud Perimeter Scan to detect vulnerabilities in your cloud environment for securing Google Cloud Platform. This enhancement is available only to VMSP…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "VM - Login issues",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Reports General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - API General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - API General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Authentication Records",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Feature Request",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM-Login Issues",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Feature Request",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "QWEB",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "Documentation",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Authentication Records",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "QWEB",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC - Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "QWEB",
+          "issue": "Policy Compliance"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T09:25:52.546636+00:00",
+      "status": "success"
+    }
   },
   "ae28bc203427": {
     "key": "ae28bc203427",
@@ -29775,7 +29868,23 @@
       "QF"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 10, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Qualys Flow 1.11 brings an addition of two new nodes to carry out important security orchestration for cloud security."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T09:25:52.546636+00:00",
+      "status": "success"
+    }
   },
   "f0003cf7e9aa": {
     "key": "f0003cf7e9aa",
@@ -29794,7 +29903,47 @@
       "XDR"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 07, 2024 (Updated February 19, 2025)",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "With this release, Qualys is introducing the Federal Information Processing Standards (FIPS) compliant build for Qualys Cloud Agent on RPM-based operating systems."
+        },
+        {
+          "heading": "Cloud Agent Enhancements",
+          "summary": "With this release, you can add scan delay and randomization for SwCA scans. Also, the scan delay and randomization range is increased for VM and PC scans from 12 hours to 24 hours."
+        },
+        {
+          "heading": "Enhancement for Endpoint Detection and Response (EDR)",
+          "summary": "Using this feature, you can connect to the remote host using a Remote shell interface. You can use the RemoteShell commands on the remote system to retrieve detailed information about the system and perform required actions if the system is…"
+        },
+        {
+          "heading": "Enhancement for File Integrity Monitoring (FIM)",
+          "summary": "With this enhancement, FIM supports monitoring symbolic links, or symlinks, within the specified directory."
+        },
+        {
+          "heading": "Behavior Changes",
+          "summary": "With this release, we have enhanced the Cloud Agent remediation processes by introducing the command execution pipeline (CEP). Qualys CEP process (qualys-cep) runs in the background, limiting resource utilization if the command manifests are not…"
+        },
+        {
+          "heading": "Platform Coverage Support",
+          "summary": "There is no new platform coverage added in this release."
+        },
+        {
+          "heading": "Known Issues, Limitations, and Workaround",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T09:25:52.546636+00:00",
+      "status": "success"
+    }
   },
   "ca1bf098e50b": {
     "key": "ca1bf098e50b",
@@ -29804,7 +29953,23 @@
       "PNS"
     ],
     "month_label": "May 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "May 8, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can purge assets in bulk. Earlier, it was possible to purge a single asset selected from the listing, reported by PS and CAPS from CSAM UI."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T09:25:52.546636+00:00",
+      "status": "success"
+    }
   },
   "66ecfa0008ad": {
     "key": "66ecfa0008ad",
