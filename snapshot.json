@@ -30103,7 +30103,23 @@
       "EDR"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 05, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "New EDR StatusesActive,Inactive, andDisabledhave been introduced that provides the enablement of the EDR status of each asset. Each status is represented with theLast Reported Timeon the asset. If EDR is not enabled for an asset, it can be done from…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T16:24:19.074505+00:00",
+      "status": "success"
+    }
   },
   "d485b6755382": {
     "key": "d485b6755382",
@@ -30113,7 +30129,23 @@
       "PM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 24, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Before this release, if any of your Windows assets were waiting for a system reboot, you needed to reboot such assets manually. Also, if the suppress reboot option is enabled, the asset reboot is suppressed unless you manually reboot it."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T16:24:19.074505+00:00",
+      "status": "success"
+    }
   },
   "89c6a2f1d0af": {
     "key": "89c6a2f1d0af",
@@ -30134,7 +30166,23 @@
       "SA"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 24, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "This release supports new features and enhancements in the following product"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T16:24:19.074505+00:00",
+      "status": "success"
+    }
   },
   "02a4d21d2fb3": {
     "key": "02a4d21d2fb3",
@@ -30144,7 +30192,23 @@
       "SA"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 23, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "This release brings new features and updates to supported cloud platforms, data centers, and desktop platforms."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T16:24:19.074505+00:00",
+      "status": "success"
+    }
   },
   "7fa20e54eb43": {
     "key": "7fa20e54eb43",
@@ -30155,7 +30219,71 @@
       "VM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 19, 2024",
+      "features": [],
+      "issues_fixed": [
+        {
+          "component": "VM - Asset Groups",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Schedule",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List Detection API",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Processing",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Reports General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Purge Assets",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "VM - API General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Map Scan",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC - PCRS Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - Authentication records, VM - Authentication records",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - UI, Shared Portal - Administration UI",
+          "issue": "Policy Compliance"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T16:24:19.074505+00:00",
+      "status": "success"
+    }
   },
   "202ccc0fc299": {
     "key": "202ccc0fc299",
