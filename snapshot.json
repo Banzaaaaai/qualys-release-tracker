@@ -29981,8 +29981,8 @@
     "month_label": "May 2024",
     "detected_at": "2026-05-18T17:20:41+00:00",
     "enrichment": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-03T16:56:58.389365+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
       "status": "failed",
       "error": "All 3 fetch attempts failed for https://docs.qualys.com/en/qgs/release-notes/qgs/release_3.7.htm"
     }
@@ -30306,7 +30306,23 @@
       "CRI"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 16, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can now view certificates and instance details of unmanaged assets detected by EASM using the following Certificate View APIs."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
+      "status": "success"
+    }
   },
   "9c7a174222ed": {
     "key": "9c7a174222ed",
@@ -30328,7 +30344,34 @@
       "CS"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 12. 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "Security Advisory: CVE-2024-3094 in liblzma"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Container re-scan",
+          "issue": "The sensor failed to re-scan the containers after specifying theContainer Scanning Intervalvalue."
+        },
+        {
+          "component": "Static Scan",
+          "issue": "Static scan failed on Docker version 25.0.1."
+        }
+      ],
+      "cves": [
+        "CVE-2024-3094"
+      ]
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
+      "status": "success"
+    }
   },
   "5b733deec9a8": {
     "key": "5b733deec9a8",
@@ -30338,7 +30381,23 @@
       "CAR"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 5, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, a new tab calledConfigurationis available to specify the list of restricted commands, assets, and assets tags suiting your environment. In addition, you can maintain a list of lab assets. The Configuration tab contains the…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
+      "status": "success"
+    }
   },
   "45548281a2ce": {
     "key": "45548281a2ce",
@@ -30363,7 +30422,68 @@
       "VMDR"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 16, 2024(Updated on May 24, 2024)",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "We have enhanced the Cloud Security Platform Applications permissions as follows"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "CA-UI",
+          "issue": "Cloud Agent UI"
+        },
+        {
+          "component": "CA-UI",
+          "issue": "Cloud Agent UI"
+        },
+        {
+          "component": "Portal-Administration UI",
+          "issue": "Administration"
+        },
+        {
+          "component": "Portal API",
+          "issue": "GAV/CSAM"
+        },
+        {
+          "component": "VM-Assets",
+          "issue": "Vulnerability Detection and Response"
+        },
+        {
+          "component": "AM&T API",
+          "issue": "Vulnerability Detection and Response"
+        },
+        {
+          "component": "Shared-Portal",
+          "issue": "Administration"
+        },
+        {
+          "component": "VM - Scan Schedule",
+          "issue": "GAV/CSAM"
+        },
+        {
+          "component": "ATS, Shared Portal",
+          "issue": "GAV/CSAM"
+        },
+        {
+          "component": "CSAM+GAV-UI, Shared - Portal",
+          "issue": "GAV/CSAM"
+        },
+        {
+          "component": "CSAM +GAV-UI",
+          "issue": "GAV/CSAM"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
+      "status": "success"
+    }
   },
   "47662c8d4971": {
     "key": "47662c8d4971",
