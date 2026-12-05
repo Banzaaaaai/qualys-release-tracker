@@ -30504,7 +30504,23 @@
       "FIM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 3, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we introducedScan Based Assets.Scan Based Assets are the assets on which Qualys Agent is not supported, however, you can monitor them remotely with Qualys Scanner."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T16:35:10.944011+00:00",
+      "status": "success"
+    }
   },
   "398fbe41c072": {
     "key": "398fbe41c072",
@@ -30526,7 +30542,23 @@
       "VM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "April 02, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "For enhanced user experience, we have made an improvement to display an error message, as shown in the following image, whenever a user attempts to generate reports or scans using unsupported time zones. This message guides the users to choose a…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T16:35:10.944011+00:00",
+      "status": "success"
+    }
   },
   "07a615e26895": {
     "key": "07a615e26895",
@@ -30548,7 +30580,31 @@
       "Conn"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 19, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "Connector 2.2 brings updates to GCP connectors and introduces new tokens."
+        },
+        {
+          "heading": "Google Cloud Platform",
+          "summary": "This feature is delivered as part ofConnector2.2,but it is enabled after the release ofQualys Cloud Platform 10.26.1andQualys Cloud Platform 3.18.0.0."
+        },
+        {
+          "heading": "New Tokens",
+          "summary": "With this release, we have introduced support for new tokens."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T16:35:10.944011+00:00",
+      "status": "success"
+    }
   },
   "ee58997f4aef": {
     "key": "ee58997f4aef",
@@ -30569,7 +30625,35 @@
       "TC"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 19, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "TotalCloud 2.9 brings updates to cloud connectors, mandates, and controls."
+        },
+        {
+          "heading": "Common Features",
+          "summary": "Common features introduced to the TotalCloud application in this release."
+        },
+        {
+          "heading": "New Mandates",
+          "summary": "With this release, we bring new mandates in support of FEDRAMP."
+        },
+        {
+          "heading": "Control Changes",
+          "summary": "Changes introduced to controls in this release."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T16:35:10.944011+00:00",
+      "status": "success"
+    }
   },
   "fd9d6517ea84": {
     "key": "fd9d6517ea84",
@@ -30586,7 +30670,27 @@
       "VM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 26, 2024",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "This new feature allows you to configure multiple proxies as a fallback option if a proxy connection with Qualys Cloud Platform fails. With this feature, you can configure up to five proxies. By default, this feature is disabled."
+        },
+        {
+          "heading": "Enhancement for Patch Management",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T16:35:10.944011+00:00",
+      "status": "success"
+    }
   },
   "290657365758": {
     "key": "290657365758",
