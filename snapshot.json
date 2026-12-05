@@ -30707,7 +30707,27 @@
       "VM"
     ],
     "month_label": "April 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 26, 2024",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "This new feature allows you to configure multiple proxies as a fallback option in case a proxy connection with Qualys Cloud Platform fails. With this feature, you can configure up to five proxies. By default, this feature is disabled."
+        },
+        {
+          "heading": "Enhancements for Patch Management",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T22:04:01.779317+00:00",
+      "status": "success"
+    }
   },
   "02eae8cc7e39": {
     "key": "02eae8cc7e39",
@@ -30727,7 +30747,72 @@
       "XDR"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 26, 2024",
+      "features": [
+        {
+          "heading": "New Features",
+          "summary": "With this feature, you can change the activation key for existing single or multiple agents from the Cloud Agent user interface. Earlier, you could change the activation key locally using the command line utility."
+        },
+        {
+          "heading": "Cloud Agent Enhancements",
+          "summary": "With this release, you can add scan delay and randomization for SwCA scans. These parametershelpspread the Cloud Agent scans over a configurable window and optimize resource consumption."
+        },
+        {
+          "heading": "Enhancements for Endpoint Detection and Response (EDR)",
+          "summary": "With this enhancement, you can prevent applications from launching by adding SHA256 of that application to the block list. If you try to launch the blocked application, an incident is reported. The incident is displayed in theIncidentstab of the…"
+        },
+        {
+          "heading": "Enhancements for File Integrity Monitoring (FIM)",
+          "summary": "With the enhancement, the event execution status is displayed in the File Integrity Monitoring application in the event details >Success Statusfield."
+        },
+        {
+          "heading": "Enhancements for Patch Management",
+          "summary": "With this enhancement, you can add randomization to downloading patches on the asset level while creating a deployment job. You can configure the Randomize Download Time, in which the agent attempts to download patches at random times after the job…"
+        },
+        {
+          "heading": "Behavior Changes",
+          "summary": "When the self-patching is enabled, the Cloud Agent downloads the new binary after each CAPI call, depending on the availability of the new binary. If the binary download fails due to certificate issues, the Cloud Agent attempts to download the new…"
+        },
+        {
+          "heading": "Platform Coverage Support",
+          "summary": "In this release, added support for the following operating systems"
+        },
+        {
+          "heading": "Known Limitations and Workaround",
+          "summary": "There are no reported and notable issues open in this release."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "CRM-115522",
+          "issue": "Fixed an issue where CloudAgentInstaller and MSI log files were not archived."
+        },
+        {
+          "component": "CRM-115602",
+          "issue": "Fixed an issue where the Cloud Agent stopped responding due to unknown characters observed during file content processing."
+        },
+        {
+          "component": "CRM-119543",
+          "issue": "An issue was observed where the Cloud Agent could not fetch the IPv4 address during the CAPI interval. As a result, public IPs were unintentionally assigned to internal assets, causing discrepancies in the vulnerability count and incorrect reports. The issue is fixed now."
+        },
+        {
+          "component": "CRM-115248",
+          "issue": "Fixed an issue where the Cloud Agent installed on Microsoft Azure assets automatically upgraded to the latest version even though auto-update is prevented by selecting thePrevent auto updating of the agent binariesoption in the configuration profile."
+        },
+        {
+          "component": "CRM-114371",
+          "issue": "Fixed an issue where the Microsoft Azure portal did not display the Cloud Agent status."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T22:04:01.779317+00:00",
+      "status": "success"
+    }
   },
   "4b29324da177": {
     "key": "4b29324da177",
@@ -30738,7 +30823,23 @@
       "GAV"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 28, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we introduced a new score, \"Attribution Confidence\", for assets discovered through an EASM discovery. The possible values are High, Medium, and Low. With this score, you can now understand which assets belong to your organization…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T22:04:01.779317+00:00",
+      "status": "success"
+    }
   },
   "147416c9e846": {
     "key": "147416c9e846",
@@ -30748,7 +30849,27 @@
       "CS"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 14, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "A new registry type for the GitHub Container Registry (GHCR) is now available. Earlier, GHCR was supported under the 'Docker V2- Private' category. The GHCR option supports all GitHub accounts - Personal, Enterprise, and Organization."
+        },
+        {
+          "heading": "Known Issues",
+          "summary": "The following are the Known issues in this release."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T22:04:01.779317+00:00",
+      "status": "success"
+    }
   },
   "38a9a30e2069": {
     "key": "38a9a30e2069",
@@ -30769,7 +30890,44 @@
       "CS"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 14. 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "A new registry type for the GitHub Container Registry (GHCR) is now available. Earlier, GHCR was supported under the \"Docker V2- Private\" category. GHCR option supports all GitHub accounts - Personal, Enterprise, and Organization."
+        },
+        {
+          "heading": "Known Issues",
+          "summary": "The following issue has been identified in this release"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Qualys Agent",
+          "issue": "Tolerations defined by a customer on Qualys Agent, failed to get applied on scanning pods spun by the Qualys Sensor."
+        },
+        {
+          "component": "Scan",
+          "issue": "While running a scan, the Qualys Sensor in an Openshift environment created zombie processes and failed to kill them."
+        },
+        {
+          "component": "Registry Sensor",
+          "issue": "Sensor failed to login to the secured registry (HTTPS) having a self-signed certificate and it showed the error - \"Certificate signed by unknown authority\" on containerd runtime.With this release, users can either provide the certificate through the yaml file or use the \"--insecure-registry\" argument to ignore the certificate check."
+        },
+        {
+          "component": "Registry Sensor",
+          "issue": "Sensor failed to login to the registry with an error \"unexpected EOF while looking for matching ``'\"  if the registry login password contains any \"`\" characters."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T22:04:01.779317+00:00",
+      "status": "success"
+    }
   },
   "fc168bb46748": {
     "key": "fc168bb46748",
