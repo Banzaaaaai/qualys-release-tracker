@@ -31146,7 +31146,27 @@
       "UD"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 03, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "You can now assign Report Schedule permissions to the roles and restrict the activities that the users can perform on the schedules. The Report Schedule Permissions are assigned to the Unit Manager, Scanner, and Reader roles by default. You can…"
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T22:09:27.755513+00:00",
+      "status": "success"
+    }
   },
   "c03f63f56886": {
     "key": "c03f63f56886",
@@ -31157,7 +31177,27 @@
       "CRI"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 04, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we have extended our support to display certificates obtained from External Attack Surface Management (EASM). Earlier, certificates obtained from VM, Certificate View, and Qualys Cloud Agent were displayed in the Certificate View."
+        },
+        {
+          "heading": "Issue Addressed",
+          "summary": "There was a discrepancy in certificate grade when scanning certificates was performed from both UDP and TCP protocols on the same server port while viewing certificate details. We fixed this issue by improving the scanning logic. Now, the scanning…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T22:09:27.755513+00:00",
+      "status": "success"
+    }
   },
   "4255da9dbe93": {
     "key": "4255da9dbe93",
@@ -31180,7 +31220,23 @@
       "GAV"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 04, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "Before this release, it was possible to create only one EASM profile for your subscription. With this release, you can create multiple EASM profiles for your subscription."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T22:09:27.755513+00:00",
+      "status": "success"
+    }
   },
   "3f3a3064e607": {
     "key": "3f3a3064e607",
@@ -31202,7 +31258,32 @@
       "QS"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 28, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "QScanner now supports a new cache type called \"local\". Using--cache localcommand, QScanner creates a local cache database in$USER_CACHE_DIR/qualys/qscanner/.This path can be overridden by using--cache-dirflag."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "QScanner",
+          "issue": "After completing a scan on a build machine, QScanner failed to clean the archived directory and files in the \"/tmp\" folder, which led to the \"shortage of disk space\" issue."
+        },
+        {
+          "component": "Remote Host",
+          "issue": "In the Proxy environment, QScanner failed to communicate with Qualys Gateway even when the environment variable \"HTTP_PROXY/HTTPS_PROXY\" is set."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T22:09:27.755513+00:00",
+      "status": "success"
+    }
   },
   "58ebbe2dc28a": {
     "key": "58ebbe2dc28a",
@@ -31232,7 +31313,64 @@
       "VM"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "January 22, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "With this release, Qualys has auto-enabled DNS tracking Setup which helps in monitoring the communication between the client and the server. Earlier, users withScan by Hostnameservice subscriptions had to send a request to Qualys to enable theDNS…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - Scan Backend",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - API",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - API",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - New UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "VM - UI General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Knowledge Base",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Host List API",
+          "issue": "Vulnerability Management"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T22:09:27.755513+00:00",
+      "status": "success"
+    }
   },
   "21436ed33d93": {
     "key": "21436ed33d93",
