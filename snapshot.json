@@ -29981,8 +29981,8 @@
     "month_label": "May 2024",
     "detected_at": "2026-05-18T17:20:41+00:00",
     "enrichment": {
-      "attempts": 2,
-      "last_attempt_at": "2026-12-04T22:14:11.908649+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-06T16:35:29.740258+00:00",
       "status": "failed",
       "error": "All 3 fetch attempts failed for https://docs.qualys.com/en/qgs/release-notes/qgs/release_3.7.htm"
     }
@@ -30937,7 +30937,23 @@
       "PNS"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 18, 2024",
+      "features": [
+        {
+          "heading": "Issue Addressed",
+          "summary": "This release includes a fix to address an issue with the count of assets displayed on the Active Assets (7 Days) and New Discoveries (24 Hours) cards in the Sensors tab of the Network Passive Sensor (NPS) application. Previously, the count included…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T16:35:29.740258+00:00",
+      "status": "success"
+    }
   },
   "a84a59abe6bf": {
     "key": "a84a59abe6bf",
@@ -30969,7 +30985,48 @@
       "WAS"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 12, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can create new widgets to display scan schedules and report schedule data."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "New WAS-UI",
+          "issue": "An issue was observed where data did not load in theWeb ApplicationsandScanstabs in WAS new UI. However, the data was visible in the classic WAS UI. This issue is fixed."
+        },
+        {
+          "component": "New WAS-UI",
+          "issue": "We have fixed an issue where the subusers could not launch the test authentication scan."
+        },
+        {
+          "component": "New WAS-UI",
+          "issue": "An issue was observed when the user tried to launch a retest for multiple detections using the new WAS UI.This issue is resolved, and the user can retest multiple findings from the same web application."
+        },
+        {
+          "component": "New WAS-UI",
+          "issue": "An issue where the Super User could not edit authentication records with selenium scripts created by inactive or deleted users is fixed."
+        },
+        {
+          "component": "New WAS-UI",
+          "issue": "In a scenario where the user has created a web application report schedule and edits the name of the web application included in the report, the new name of the edited web application is not displayed in the report schedule.This issue is resolved, and the edited name of the web application is displayed in the Target section of the web application report schedule."
+        },
+        {
+          "component": "New WAS- UI",
+          "issue": "A discrepancy was observed in the data displayed in the dashboard widget and the actual data. The issue is resolved."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T16:35:29.740258+00:00",
+      "status": "success"
+    }
   },
   "4ac63b22113f": {
     "key": "4ac63b22113f",
@@ -30980,7 +31037,80 @@
       "VM"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March  19, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "With this release, the API at the subscription is disabled for the Prospect/Trial accounts to encourage proper adherence to API guidelines. When the account type is converted from Prospect/Trial to Customer (VMDR purchased), the standard API access…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "VM - UI General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Schedule",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Knowledge Base",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - User Management",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Assets",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - AGMS Integration",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - Scan Based Report",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - SAML Authentication",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM - API General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "VM -UI General",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC -PCRS",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC -Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC -UI",
+          "issue": "Policy Compliance"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T16:35:29.740258+00:00",
+      "status": "success"
+    }
   },
   "d6d74d615933": {
     "key": "d6d74d615933",
@@ -30990,7 +31120,23 @@
       "PM"
     ],
     "month_label": "March 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "March 08, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With the release, the following enhancements are made to theRequest for Credentialssection from step 7/9 of Mac job creation."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T16:35:29.740258+00:00",
+      "status": "success"
+    }
   },
   "6b3c015204ad": {
     "key": "6b3c015204ad",
