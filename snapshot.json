@@ -31381,7 +31381,40 @@
       "VM"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 15, 2024",
+      "features": [
+        {
+          "heading": "What’s New?",
+          "summary": "The Key field used to input the key name for identifying a specific key-value pair is now no longer required when you are using Database Secrets Engine or Active Directory (AD) Secrets Engine while creating or updating HashiCorp authentication…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "PC - Reports",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "PC - UI",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "VM - Scan Processing",
+          "issue": "Vulnerability Management"
+        },
+        {
+          "component": "Shared Services - AGMS",
+          "issue": "Vulnerability Management"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T20:59:46.994807+00:00",
+      "status": "success"
+    }
   },
   "a06e29d6d5f3": {
     "key": "a06e29d6d5f3",
@@ -31403,7 +31436,23 @@
       "VMDR Mobile"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 09, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can now see the user name for the Intune synced assets. As a result, based on the user name, you can find the Intune synced assets with theEnrolledstatus. You can send emails to concerned users referring to the user name…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T20:59:46.994807+00:00",
+      "status": "success"
+    }
   },
   "314e3c858f59": {
     "key": "314e3c858f59",
@@ -31414,7 +31463,27 @@
       "VM"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 15, 2024",
+      "features": [],
+      "issues_fixed": [
+        {
+          "component": "PC - API",
+          "issue": "Policy Compliance"
+        },
+        {
+          "component": "VM - Scans",
+          "issue": "Vulnerability Management"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T20:59:46.994807+00:00",
+      "status": "success"
+    }
   },
   "c9879a20e496": {
     "key": "c9879a20e496",
@@ -31424,7 +31493,23 @@
       "QF"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 01, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we have introduced two General Nodes"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T20:59:46.994807+00:00",
+      "status": "success"
+    }
   },
   "d130b5821ea3": {
     "key": "d130b5821ea3",
@@ -44562,6 +44647,36 @@
     "enrichment": {
       "attempts": 1,
       "last_attempt_at": "2026-12-02T12:45:49.703222+00:00",
+      "status": "success"
+    }
+  },
+  "c5ac7575c293": {
+    "key": "c5ac7575c293",
+    "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_26.htm",
+    "title": "Qualys Flow 1.26",
+    "tags": [
+      "QF"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-07T20:59:46+00:00",
+    "details": {
+      "release_date": "December 7, 2026To streamline delivery, Qualys Flow 1.26.0 brings you the updates from both 1.25.0 and 1.26.0 in one deployment, so you can access all the latest features and enhancements at once. Details for each version are provided in the sections below.",
+      "features": [
+        {
+          "heading": "Release 1.26",
+          "summary": "Qualys Flow 1.26 expands Oracle Cloud Infrastructure (OCI) region support for your workflows."
+        },
+        {
+          "heading": "Release 1.25",
+          "summary": "QFlow 1.25 adds a permissions check for Amazon Web Services (AWS) connectors in the workflow Editor."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T20:59:46.994807+00:00",
       "status": "success"
     }
   }
