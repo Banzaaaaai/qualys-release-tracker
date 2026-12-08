@@ -31561,7 +31561,23 @@
       "EDR"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 12, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "We have introduced Qualys Policy Audit (PA) integration with EDR lists the CIDs, Control Statement, and MITRE Technique ID that failed the Qualys Policy Audit assessment due to endpoint misconfiguration.The following screenshot is an example of…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T03:53:02.416194+00:00",
+      "status": "success"
+    }
   },
   "1ae216709e2f": {
     "key": "1ae216709e2f",
@@ -31571,7 +31587,23 @@
       "PM"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 08, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, you can Randomize Patch Download for Windows deployment jobs to randomize patch downloading on the asset level. This results in optimizing your network bandwidth utilization for a defined job across multiple assets.You can…"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T03:53:02.416194+00:00",
+      "status": "success"
+    }
   },
   "25c620fe156c": {
     "key": "25c620fe156c",
@@ -31598,7 +31630,92 @@
       "WAS"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 05, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this new feature, you can change the activation key for single or multiple agents from the Cloud Agent user interface. Earlier, you could change the activation key locally using commands."
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "CA-API",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "CA - UI/Documentation",
+          "issue": "Cloud Agent"
+        },
+        {
+          "component": "CM-UI",
+          "issue": "Continuous Monitoring"
+        },
+        {
+          "component": "CV - Azure Connector",
+          "issue": "Connector"
+        },
+        {
+          "component": "CSAM+GAV-UI",
+          "issue": "Asset View"
+        },
+        {
+          "component": "Portal-Administration UI",
+          "issue": "Administration"
+        },
+        {
+          "component": "Portal-Administration UI",
+          "issue": "Administration"
+        },
+        {
+          "component": "Portal-Adminstration UI",
+          "issue": "Administration"
+        },
+        {
+          "component": "PVM-VMDR",
+          "issue": "Vulnerability Management Detection and Response"
+        },
+        {
+          "component": "PVM-VMDR",
+          "issue": "Vulnerability Management Detection and Response"
+        },
+        {
+          "component": "PVM-UI",
+          "issue": "Vulnerability Management Detection and Response"
+        },
+        {
+          "component": "PVM-Widget",
+          "issue": "Vulnerability Management Detection and Response"
+        },
+        {
+          "component": "SAQ - Questionnaire",
+          "issue": "Security Assessment Questionnaire"
+        },
+        {
+          "component": "VMDR",
+          "issue": "Vulnerability Management Detection and Response"
+        },
+        {
+          "component": "WAS-API",
+          "issue": "Web Application Scanning"
+        },
+        {
+          "component": "WAS-API",
+          "issue": "Web Application Scanning"
+        },
+        {
+          "component": "WAS-UI",
+          "issue": "Web Application Scanning"
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T03:53:02.416194+00:00",
+      "status": "success"
+    }
   },
   "de29bf34d5a4": {
     "key": "de29bf34d5a4",
@@ -31620,7 +31737,27 @@
       "CAR"
     ],
     "month_label": "February 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "February 02, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "With this release, we have added two new optional text fields,Impact, andSolution, for addingQIDDetailswhile creating aCustomQIDscript."
+        },
+        {
+          "heading": "Previous Release Notes",
+          "summary": "If you want to refer to the previous releases release notes that were in the PDF format, refer to theRelease Notespage."
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T03:53:02.416194+00:00",
+      "status": "success"
+    }
   },
   "6bd7fa6f360a": {
     "key": "6bd7fa6f360a",
@@ -31646,7 +31783,40 @@
       "UD"
     ],
     "month_label": "January 2024",
-    "detected_at": "2026-05-18T17:20:41+00:00"
+    "detected_at": "2026-05-18T17:20:41+00:00",
+    "details": {
+      "release_date": "January 12, 2024",
+      "features": [
+        {
+          "heading": "What's New?",
+          "summary": "TheReport Scheduletab collectively lists all the dashboards along with the option that gives you information about the reports created by any user or current user. This tab reduces your time to generate data, with all the report schedules and its…"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "UD-VM",
+          "issue": "We have fixed an issue where the widget colors on the Dashboard user interface appear exactly as in the dashboard report."
+        },
+        {
+          "component": "UD-VM",
+          "issue": "The layout discrepancy issue for the dashboard report and the scheduled dashboard report is now resolved."
+        },
+        {
+          "component": "UD-VM",
+          "issue": "Previously, while working on multiple tabs, the user could not tag the dashboard temporarily for the session unless theKeep Selection Persistenttoggle is enabled. Now, the user can tag dashboards for the particular logged-in session, and selected tags are shown even after switching the tabs."
+        },
+        {
+          "component": "UD-VM",
+          "issue": "Initially, all decimal values between 1 and 99 were shown on the widgets. Now, the issue is fixed, and any decimal value above 99 and below 100 is shown on widgets."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T03:53:02.416194+00:00",
+      "status": "success"
+    }
   },
   "8242f12e2227": {
     "key": "8242f12e2227",
