@@ -44396,7 +44396,23 @@
       "UD"
     ],
     "month_label": "November 2026",
-    "detected_at": "2026-11-18T16:43:49+00:00"
+    "detected_at": "2026-11-18T16:43:49+00:00",
+    "details": {
+      "release_date": "November 17, 2026This release lets you open the dashboard you are viewing in a new browser tab, sothat you can comparedashboards side by side.",
+      "features": [
+        {
+          "heading": "Same Dashboard in New Browser Tabs",
+          "summary": "What Changed For You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-09T01:03:35.477676+00:00",
+      "status": "success"
+    }
   },
   "5aa8885fed80": {
     "key": "5aa8885fed80",
@@ -44620,7 +44636,27 @@
       "CA"
     ],
     "month_label": "November 2026",
-    "detected_at": "2026-11-23T19:28:41+00:00"
+    "detected_at": "2026-11-23T19:28:41+00:00",
+    "details": {
+      "release_date": "November 20, 2026Cloud Agent for macOS Intel 7.0 supports an independent patch management tool for reliable patching. Also, you can now automate macOS updates with saved credentials and get patch management notifications with an updated notification header.",
+      "features": [
+        {
+          "heading": "Independent Patch Management for Seamless Patching",
+          "summary": "What's New"
+        },
+        {
+          "heading": "Unified TruRisk Eliminate",
+          "summary": "What Changed For You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-09T01:03:35.477676+00:00",
+      "status": "success"
+    }
   },
   "fab5c952191b": {
     "key": "fab5c952191b",
