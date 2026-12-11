@@ -45280,6 +45280,38 @@
       "VMDR OT"
     ],
     "month_label": "December 2026",
-    "detected_at": "2026-12-11T00:39:50+00:00"
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "December 10, 2026This release helps you assess OT assets faster with operating system, hardware, and activity details on theAssetstab.Confidence levelshelp you spot inaccurate asset data, and new QQL tokens let you search for assets by confidence level. You can also group records by attribute to find the data you need and review up to90 daysof network conversations.",
+      "features": [
+        {
+          "heading": "View Key OT Asset Details on the Assets Tab",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Spot Unreliable Operating System and Hardware Data with Confidence Levels",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Analyze Data with Group By",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "View Network Conversations Up to 90 Days",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "New QQL Tokens",
+          "summary": "This release adds the following QQL tokens"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T07:22:48.190184+00:00",
+      "status": "success"
+    }
   }
 }
