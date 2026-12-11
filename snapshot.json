@@ -45047,5 +45047,239 @@
       "last_attempt_at": "2026-12-08T19:46:17.172833+00:00",
       "status": "success"
     }
+  },
+  "e83657f6a254": {
+    "key": "e83657f6a254",
+    "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/tas_2_13_was_1_33.htm",
+    "title": "TotalAppSec 2.13 | Web Application Scanning 1.33",
+    "tags": [
+      "TAS",
+      "WAS"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "December 10, 2026In this release, API scans can authenticate with Postman collections, and dashboards with Web Application Scanning widgets support scheduled reports. Web applications and APIs discovered through a connector now show the name of the asset they belong to.The Debug Scan option is now available for discovery scans. Report schedules can skip the notification email when a report has no findings. The release also includes fixes for dashboards, reports, scans, discovery, and other areas.",
+      "features": [
+        {
+          "heading": "Diagnose Vulnerability Scans with Scan Analyzer",
+          "summary": "Applies to:TotalAppSec"
+        },
+        {
+          "heading": "Authenticate Scans with Postman Collections",
+          "summary": "Applies to:TotalAppSec"
+        },
+        {
+          "heading": "Schedule Reports for Dashboards with Web Application Scanning Widgets",
+          "summary": "Applies to:TotalAppSec and Web Application Scanning"
+        },
+        {
+          "heading": "Skip Notification Emails for Scheduled Reports with No Findings",
+          "summary": "Applies to:TotalAppSec"
+        },
+        {
+          "heading": "Trace Discovered APIs to Their Assets",
+          "summary": "Applies to:TotalAppSec"
+        },
+        {
+          "heading": "Troubleshoot Discovery Scans with Debug Scan",
+          "summary": "Applies to:TotalAppSec and Web Application Scanning"
+        },
+        {
+          "heading": "Fixes",
+          "summary": "The following important and notable customer issues are fixed in this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T00:39:50.089545+00:00",
+      "status": "success"
+    }
+  },
+  "fd1d77589bd7": {
+    "key": "fd1d77589bd7",
+    "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_pa/pa/release_1_19_api.htm",
+    "title": "Policy Audit Release 1.19 API",
+    "tags": [
+      "API",
+      "PA"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "december 9, 2026This release adds support for user-defined controls (UDCs) to the Policy Compliance Assessment Service (PCAS) policy section APIs. You can now add, update, reorder, and remove UDCs in a policy, and manage their technologies and evaluation logic, the same way you manage system-defined controls. This release also adds the new Export Policy API, which exports a policy with its UDCs, and therun_nowaction in the Scheduled Compliance Scan API, which launches a scheduled compliance scan immediately.",
+      "features": [
+        {
+          "heading": "Manage UDCs in Policies",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Export Policy API: Export Policies with UDCs",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Scheduled Compliance Scan API: Run a Scheduled Scan Immediately",
+          "summary": "What's New for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T00:39:50.089545+00:00",
+      "status": "success"
+    }
+  },
+  "1e915b799f3c": {
+    "key": "1e915b799f3c",
+    "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_pa/pa/release_1_19.htm",
+    "title": "Policy Audit Release 1.19",
+    "tags": [
+      "PA"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "december 9, 2026This release introduces the new Controls tab, where you can search, filter, and manage all your system-defined and user-defined controls in one place. You can now start a 30-day free trial of Audit Fix directly from Policy Audit and run a scheduled compliance scan immediately with Run Now. The Activity Log now shows who activated, deactivated, or changed a control. Script-based UDCs now support AIX 7.x, and policy reports show the number of disabled controls. IBM DB2 system record templates also now support authentication vaults.",
+      "features": [
+        {
+          "heading": "Manage Controls in the New Controls Tab",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Start a 30-Day Free Trial of Audit Fix",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Run Scheduled Compliance Scans Immediately",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Update - Improved Control Statements for SDCs",
+          "summary": "We previously introduced the Improved Control Statements for SDCs feature that allowed you to use clearer, more accurate control statements for System Defined Controls (SDCs). Each new statement names the setting, service, or parameter that the…"
+        },
+        {
+          "heading": "Track Control Changes in the Activity Log",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Script Based UDC Support for AIX 7.x",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "View the Disabled Control Count in Policy Reports",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Use Authentication Vaults with IBM DB2 System Record Templates",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Fixes",
+          "summary": "The following customer reported issues are fixed in this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": [
+        "CVE-2016-3715",
+        "CVE-2016-3718"
+      ]
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T00:39:50.089545+00:00",
+      "status": "success"
+    }
+  },
+  "d2d4dc009af5": {
+    "key": "d2d4dc009af5",
+    "url": "https://docs.qualys.com/en/vm/release-notes/qweb/release_10_42_api.htm",
+    "title": "Enterprise TruRisk™ Platform 10.42 API",
+    "tags": [
+      "API",
+      "VM"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "DECEMBER 9, 2026This release updates the Scan Report Template API to filter vulnerabilities by a Qualys Detection Score (QDS) range and to include the Vulnerability Published Date in host-based and scan-based report templates.",
+      "features": [
+        {
+          "heading": "Qualys Vulnerability Management (VM)",
+          "summary": "Enhancement"
+        },
+        {
+          "heading": "Reports API: Configure QDS Range in Scan Report Template",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Report API: Configure Published Date in Scan Report Template",
+          "summary": "What CHANGED for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T00:39:50.089545+00:00",
+      "status": "success"
+    }
+  },
+  "c744b6533acc": {
+    "key": "c744b6533acc",
+    "url": "https://docs.qualys.com/en/vm/release-notes/qweb/release_10_42.htm",
+    "title": "Enterprise TruRisk™ Platform 10.42",
+    "tags": [
+      "VM"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00",
+    "details": {
+      "release_date": "DECEMBER 9, 2026This release adds scheduling for Agent Deployment jobs in Vulnerability Management (VM) to automate Cloud Agent rollout across your environment. Scan report templates now filter vulnerabilities by a Qualys Detection Score (QDS) range and include the vulnerability Published Date in report output. It also includes several fixes across Vulnerability Management.",
+      "features": [
+        {
+          "heading": "Qualys Vulnerability Management (VM)",
+          "summary": "NEW FEATURE"
+        },
+        {
+          "heading": "Automate Cloud Agent Rollout with Scheduled Agent Deployment Jobs",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Filter Reports by a Qualys Detection Score Range",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Display the Vulnerability Published Date in your Scan Reports",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Fixes",
+          "summary": "The following reported and notable customer issues are fixed in this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T00:39:50.089545+00:00",
+      "status": "success"
+    }
+  },
+  "fa1d564a390e": {
+    "key": "fa1d564a390e",
+    "url": "https://docs.qualys.com/en/vmdr-ot/release-notes/vmdr-ot/release_1_7_2.htm",
+    "title": "VMDR OT 1.7.2",
+    "tags": [
+      "VMDR OT"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-11T00:39:50+00:00"
   }
 }
