@@ -45313,5 +45313,181 @@
       "last_attempt_at": "2026-12-11T07:22:48.190184+00:00",
       "status": "success"
     }
+  },
+  "090c4c942534": {
+    "key": "090c4c942534",
+    "url": "https://docs.qualys.com/en/ud/release-notes/unified_dashboard/release_2_19.htm",
+    "title": "Unified Dashboard 2.19",
+    "tags": [
+      "UD"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-14T15:02:21+00:00",
+    "details": {
+      "release_date": "December 14, 2026This release adds Tag Hierarchy widgets to dashboard reports and fixes issues with pie chart legends, VM table widgets in reports, and dashes for unselected columns in table widgets.",
+      "features": [
+        {
+          "heading": "Dashboard Reports Now Include Tag Hierarchy Widgets",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Fixes",
+          "summary": "The following reported and notable customer issues are fixed in this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
+      "status": "success"
+    }
+  },
+  "4d8a73b4ff65": {
+    "key": "4d8a73b4ff65",
+    "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_23_api.htm",
+    "title": "Connector Release 2.23 API",
+    "tags": [
+      "API",
+      "Conn"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-14T15:02:21+00:00",
+    "details": {
+      "release_date": "December 14, 2026This release updates the FlexScan Setup Service Account API to enable scanning of your Google Cloud Storage buckets for sensitive data.",
+      "features": [
+        {
+          "heading": "Enable Sensitive Data Scanning for GCP Cloud Storage Buckets",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
+      "status": "success"
+    }
+  },
+  "cc22f3de5bee": {
+    "key": "cc22f3de5bee",
+    "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_23.htm",
+    "title": "Connector Release 2.23",
+    "tags": [
+      "Conn"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-14T15:02:21+00:00",
+    "details": {
+      "release_date": "December 14, 2026Connector 2.23 extends support for 5 new AWS regions.",
+      "features": [
+        {
+          "heading": "Support for New AWS Regions",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
+      "status": "success"
+    }
+  },
+  "bbb886d49e65": {
+    "key": "bbb886d49e65",
+    "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_30_api.htm",
+    "title": "TotalCloud Release 2.30 API",
+    "tags": [
+      "API",
+      "TC"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-14T15:02:21+00:00",
+    "details": {
+      "release_date": "December 14, 2026This release enables you to retrieve Amazon Bedrock AgentCore and Azure AI Foundry Agent resources using the Get Resources API.",
+      "features": [
+        {
+          "heading": "Get Resources API: Support for Amazon Bedrock AgentCore and Azure AI Foundry Agent Resources",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
+      "status": "success"
+    }
+  },
+  "d64ac417ec8d": {
+    "key": "d64ac417ec8d",
+    "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_30.htm",
+    "title": "TotalCloud Release 2.30",
+    "tags": [
+      "TC"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-14T15:02:21+00:00",
+    "details": {
+      "release_date": "December 14, 2026TotalCloud Release 2.30 lets you create a single Cloud Security Posture Management (CSPM) report across all your clouds and build rich filters for Inventory and Posture. TotalCloud discovers Amazon Bedrock AgentCore runtimes and guardrails, groups Oracle Cloud Infrastructure posture results by compartment, and assesses Google Cloud Platform (GCP) Assured Workloads projects. You can also find sensitive data in GCP Cloud Storage buckets and search for resources by Qualys tag, including dynamic tags. Finally, the release brings full JSON metadata for Amazon Web Services (AWS) and Microsoft Azure resources, new tokens, control updates, and fixes.",
+      "features": [
+        {
+          "heading": "Create One CSPM Report That Covers All Your Clouds",
+          "summary": ""
+        },
+        {
+          "heading": "Rich Filters for Inventory and Posture",
+          "summary": ""
+        },
+        {
+          "heading": "Discover Amazon Bedrock AgentCore Runtimes and Guardrails",
+          "summary": ""
+        },
+        {
+          "heading": "Group and Filter OCI Posture Results by Compartment",
+          "summary": ""
+        },
+        {
+          "heading": "Assess the Posture of Your GCP Assured Workloads Projects",
+          "summary": ""
+        },
+        {
+          "heading": "Find Sensitive Data Stored in Your GCP Cloud Storage Buckets",
+          "summary": ""
+        },
+        {
+          "heading": "Find Resources by Qualys Tag Including Dynamic Tags",
+          "summary": ""
+        },
+        {
+          "heading": "See the Full JSON Metadata for AWS and Azure Resources",
+          "summary": ""
+        },
+        {
+          "heading": "New Tokens",
+          "summary": "The following section describes the new tokens introduced as part of TotalCloud 2.30."
+        },
+        {
+          "heading": "Control Updates",
+          "summary": ""
+        },
+        {
+          "heading": "Fixes",
+          "summary": ""
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
+      "status": "success"
+    }
   }
 }
