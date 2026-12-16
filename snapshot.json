@@ -45489,5 +45489,138 @@
       "last_attempt_at": "2026-12-14T15:02:21.840360+00:00",
       "status": "success"
     }
+  },
+  "da2005fc5349": {
+    "key": "da2005fc5349",
+    "url": "https://docs.qualys.com/en/ta/release-notes/total_ai/release_2_1.htm",
+    "title": "TotalAI 2.1",
+    "tags": [
+      "TA"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-16T15:01:54+00:00",
+    "details": {
+      "release_date": "December 16, 2026Qualys TotalAI 2.1 extends AI discovery to employee hosts and containers and adds guardrail remediation for AWS Bedrock models. It adds large language model (LLM) scanning on AWS SageMaker, OCI Generative AI, and the OpenAI Responses API. TotalAI 2.1 also shortens the scan workflow and reports consumption in Qualys Units (QLU).",
+      "features": [
+        {
+          "heading": "Track AI Usage on Employee Hosts With Workforce AI",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Discover AI Components Running in Containers",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Identify AI Attack Paths With AI Insights in TotalAI",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Close AWS Bedrock Guardrail Gaps Without Leaving TotalAI",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Scan LLMs Hosted on AWS SageMaker, OCI Generative AI, and OpenAI Responses API",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Launch Model and MCP Server Scans in Fewer Steps",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Share AI Inventory and Detection Data Outside TotalAI With CSV Export",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Monitor TotalAI Usage in Qualys Units",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Identify Each AI Workload by Detection Type and Asset",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Scan MCP Servers That Expect API Keys in Custom Headers",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Keep Long AWS Connector Scans Authenticated",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Build Option Profiles by Scan Type and Attack Category",
+          "summary": "What has changed"
+        },
+        {
+          "heading": "Retrieve MCP Server Detections Through the Detection API",
+          "summary": "What has changed"
+        }
+      ],
+      "issues_fixed": [
+        {
+          "component": "Scans",
+          "issue": "We fixed an issue where scans failed to launch on the US-01 platform."
+        }
+      ],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T15:01:54.123031+00:00",
+      "status": "success"
+    }
+  },
+  "cc1a6cca2564": {
+    "key": "cc1a6cca2564",
+    "url": "https://docs.qualys.com/en/etm-identity/release-notes/etm_identity/release_1_7.htm",
+    "title": "ETM Identity 1.7.0",
+    "tags": [
+      "ID"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-16T15:01:54+00:00",
+    "details": {
+      "release_date": "December 15, 2026ETM Identity 1.7.0 helps you track how identity risk changes over time and investigate attack paths to your most privileged assets without leaving ETM Identity. This release also brings Active Directory (AD) alerts and events to your dashboards.",
+      "features": [
+        {
+          "heading": "Track TruRisk Score Changes Over Time with Trend Support",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "See How Attackers Could Reach Your Tier-0 Assetswith Attack Path (Beta)",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Monitor Active Directory Alerts and Events from Your Dashboard",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "See What DrivesYourTruRiskScore",
+          "summary": "What Changed for You"
+        },
+        {
+          "heading": "Detect More Identity Risks with the Active Directory Connector",
+          "summary": "What Changed for You"
+        },
+        {
+          "heading": "Process Large Active Directory Scans Faster and More Reliably",
+          "summary": "What Changed for You"
+        },
+        {
+          "heading": "InventoryRenamed and Reorganized to MatchUnified Asset Inventory",
+          "summary": "What Changed for You"
+        },
+        {
+          "heading": "See All Findings by Default on the Findings Tab",
+          "summary": "What Changed for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T15:01:54.123031+00:00",
+      "status": "success"
+    }
   }
 }
