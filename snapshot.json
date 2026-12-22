@@ -45622,5 +45622,73 @@
       "last_attempt_at": "2026-12-16T15:01:54.123031+00:00",
       "status": "success"
     }
+  },
+  "8939f28202a3": {
+    "key": "8939f28202a3",
+    "url": "https://docs.qualys.com/en/ca/release-notes/cloud_agent/linux_intel/release_8_0.htm",
+    "title": "Cloud Agent Linux x86_64 8.0",
+    "tags": [
+      "CA"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-22T07:46:36+00:00",
+    "details": {
+      "release_date": "December 21, 2026Cloud Agent for Linux 8.0 brings you agent-based TruConfirm for exploitability validation, ETM IdentityÂ for visibility into local and non-human identities, Remote Detections that let the agent run network-style detections without a separate scanner, and support for Microsoft Azure Linux 4.0.",
+      "features": [
+        {
+          "heading": "Validate Asset Exploitability using Linux Cloud Agent",
+          "summary": "What's New"
+        },
+        {
+          "heading": "Gain Visibility into Local and Non-Human Identities with ETM Identity",
+          "summary": "What's New"
+        },
+        {
+          "heading": "Run Remote Detections without a Separate Scanner",
+          "summary": "What's New"
+        },
+        {
+          "heading": "Install Cloud Agent on Microsoft Azure Linux 4.0",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Issues Resolved",
+          "summary": "The following important and notable customer issues are fixed in this release"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T07:46:36.021490+00:00",
+      "status": "success"
+    }
+  },
+  "6bd875c72cb6": {
+    "key": "6bd875c72cb6",
+    "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_15.htm",
+    "title": "Out-of-Band Configuration Assessment 1.15",
+    "tags": [
+      "OCA"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-22T07:46:36+00:00",
+    "details": {
+      "release_date": "December 21, 2026This release introduces improvements to the Out-of-band Configuration Assessment (OCA) user interface.",
+      "features": [
+        {
+          "heading": "ImprovedÂ User Interface",
+          "summary": "What Changed For You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T07:46:36.021490+00:00",
+      "status": "success"
+    }
   }
 }
