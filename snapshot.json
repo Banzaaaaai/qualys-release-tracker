@@ -45690,5 +45690,31 @@
       "last_attempt_at": "2026-12-22T07:46:36.021490+00:00",
       "status": "success"
     }
+  },
+  "aa29511f07fb": {
+    "key": "aa29511f07fb",
+    "url": "https://docs.qualys.com/en/edr/release-notes/endpoint_detection_and_response/release_3_9.htm",
+    "title": "Endpoint Detection and Response 3.9.0",
+    "tags": [
+      "EDR"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-24T15:01:40+00:00",
+    "details": {
+      "release_date": "DECEMBER 23, 2026This release lets you deploy SSL certificates securely on macOS.",
+      "features": [
+        {
+          "heading": "Secure SSL Certificate Deployment on macOS",
+          "summary": "What's New for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T15:01:40.464989+00:00",
+      "status": "success"
+    }
   }
 }
