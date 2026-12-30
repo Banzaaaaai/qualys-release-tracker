@@ -45716,5 +45716,113 @@
       "last_attempt_at": "2026-12-24T15:01:40.464989+00:00",
       "status": "success"
     }
+  },
+  "2ad9d56e7401": {
+    "key": "2ad9d56e7401",
+    "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_16_api.htm",
+    "title": "Enterprise TruRisk Management 1.16 API",
+    "tags": [
+      "API",
+      "ETM"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-30T07:46:34+00:00",
+    "details": {
+      "release_date": "December 29, 2026This release introduces five TruConfirm APIs. Use them to get the option profiles, networks, and internal scanner appliances of your subscription, to list TruConfirm scans, and to get the details of a scan.This release also introduces the Export InstaScan Findings API. Use it to export InstaScan findings as a CSV file.For the other features in this release, seeETM Release 1.16.",
+      "features": [
+        {
+          "heading": "View TruConfirm Scan Inputs and Scans with the New TruConfirm APIs",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Export InstaScan Findings with the New InstaScan API",
+          "summary": "What's New for You"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": [
+        "CVE-2026-1234",
+        "CVE-2026-5678"
+      ]
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-30T07:46:34.637653+00:00",
+      "status": "success"
+    }
+  },
+  "bc17697b5c5a": {
+    "key": "bc17697b5c5a",
+    "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_16.htm",
+    "title": "Enterprise TruRisk Management 1.16",
+    "tags": [
+      "ETM"
+    ],
+    "month_label": "December 2026",
+    "detected_at": "2026-12-30T07:46:34+00:00",
+    "details": {
+      "release_date": "December 29, 2026You can now run Risk Workbench plans against a deadline: set a due date, see which plans are overdue, and hand remediation owners one ZIP file with the findings, assets, and patches they need. You can also check the progress of active plans and see how many findings are ignored.In Attack Path, each rule in the Catalog has a details page. ROCky can show charts in its answers and the full results of each step it takes. TruLens shows when TruConfirm validation became available for a CVE, and you can select a CVE source from a list when you search. You can also search InstaScan findings with new tokens.With the new APIs, you can get TruConfirm scans and scan settings, and export InstaScan findings.Feature AvailabilityEach feature in these release notes shows its availability:Generally Available: Available to all customers when the release is deployed on your platform.Enablement Required: Available on request. To turn it on, contact Qualys Support or your Technical Account Manager (TAM).",
+      "features": [
+        {
+          "heading": "Set Due Dates and Track Plan Status in Risk Workbench",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Track Ignored Findings and Progress in Plan Performance",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Export a Plan as a Remediation Package",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Choose Which Columns You See in the Risk Workbench Plan List",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "See What Each Attack Path Rule Detects and How to Reduce the Risk (Beta)",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Get Charts in ROCky Answers and Check the Data Behind Them",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "See When TruConfirm Validation Became Available for a CVE",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Select a CVE Source from a List When You Search in TruLens",
+          "summary": "What Changed For You"
+        },
+        {
+          "heading": "Search InstaScan Findings by Advisory, Title, or Date",
+          "summary": "Availability:Enablement Required"
+        },
+        {
+          "heading": "Search Attack Path Rules by Rule ID (Beta)",
+          "summary": "Availability:Enablement Required (Beta)"
+        },
+        {
+          "heading": "Get TruConfirm Scans and Scan Settings Through APIs",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Export InstaScan Findings with an API",
+          "summary": "What's New for You"
+        },
+        {
+          "heading": "Issues Resolved",
+          "summary": "This release fixes the following issues"
+        }
+      ],
+      "issues_fixed": [],
+      "cves": []
+    },
+    "enrichment": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-30T07:46:34.637653+00:00",
+      "status": "success"
+    }
   }
 }
